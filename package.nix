@@ -55,7 +55,7 @@
 
 let
   pname = "claude-desktop";
-  version = "1.18286.0";
+  version = "20.12914.0";
 
   arch = {
     x86_64-linux = "amd64";
@@ -64,12 +64,12 @@ let
 
   srcs = {
     x86_64-linux = fetchurl {
-      url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_1.18286.0_amd64.deb";
-      hash = "sha256-jzFK0agKq1JxGo6qvAaq5I+zQfCt6koNcmTbXKudBTY=";
+      url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_amd64.deb";
+      hash = "sha256-66I/HywV6Ts1gVin9qdFB7hl93x6q91W2NeuyrAfBro=";
     };
     aarch64-linux = fetchurl {
-      url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_1.18286.0_arm64.deb";
-      hash = "sha256-SCC5iankMzlWtsvq7icy3StJkE+6VAtHKWPIADyAhsc=";
+      url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_arm64.deb";
+      hash = "sha256-r33iEuFbKpMRhZfTwEZCjsNDPWg5X0ZDpfywKU/g2xQ=";
     };
   };
 
